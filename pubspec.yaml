@@ -1,0 +1,88 @@
+name: havana
+description: A new Flutter project.
+
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  timeago: ^3.3.0
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  image_picker: ^1.1.0
+  path_provider: ^2.1.1
+  url_launcher: ^6.3.0
+  loading_animation_widget: ^1.2.0+3
+  google_sign_in: ^6.0.2
+  mailer: ^6.0.1
+  google_fonts: ^6.3.2
+  provider: ^6.1.5+1
+  cupertino_icons: ^1.0.8
+  adaptive_theme: ^3.6.0
+  mongo_dart: ^0.10.5
+  http: ^1.1.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/Pizza Slices.gif
+    - assets/banners/banner1.jpg
+    - assets/banners/banner2.jpg
+    - assets/banners/banner3.jpg
+    - assets/categories/pizza.jpg
+    - assets/categories/burger.jpg
+    - assets/categories/pasta.jpg
+    - assets/recommendations/margherita.jpg
+    - assets/recommendations/cheeseburger.jpg
+    - assets/recommendations/pasta.jpg
+    - assets/recommendations/molten.jpg
+    - assets/recommendations/burger.jpg
+    - assets/recommendations/fries.jpg
+    - assets/user/avatar.png
+    - assets/user/avatar2.jpg
+    - assets/user/avatar1.jpg
+    - assets/user/avatar3.jpg
+    - assets/user/avatar4.jpg
+    - assets/user/avatar5.jpg
+    - assets/user/avatar6.jpg
+    - assets/user/avatar7.jpg
+    - assets/user/food1.jpg
+    - assets/user/food2.jpg
+    - assets/user/food3.jpg
+    - assets/logo.jpg
+    - assets/categories/download.png
+    - assets/categories/download (1).png
+    - assets/categories/download (2).png
+    - assets/categories/images.jpg
+    - assets/categories/images (1).jpg
+    - assets/logo2.jpg
+    - images/pizza/
+    - images/drinks/
+    - images/milkshakes/
+    - images/icecream/
+    - images/kids/
+    - images/meals/
+    - images/extras/
+    - images/landing_food.png
+    - images/landing_drinks.png
+
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/havana_logo.png"
+  adaptive_icon_foreground: "assets/images/havana_logo.png"
+  adaptive_icon_background: "#00000000"  # fully transparent (8-digit hex)
+  remove_alpha_ios: true
